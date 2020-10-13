@@ -12,3 +12,7 @@ Goes through the list of Student DTO's and adds the object at each index to the 
 **Input**: A list of Student DTO's which is to be added to the database  
 **Output**: A list which mirrors the input  
 Goes through the list of Student DTO's, cycles through each objects corresponding list of classes, finding the seat location for each and adding these to the appropriate location in the database  
+### public StudentDTO GetSeatAPI(StudentDTO student)  
+**Input**: A Student DTO representing the student whos seat is desired  
+**Output**: An updated Student DTO object  
+Retrieves the seat objects contained within the StudentDTO and updates the database appropriately    
