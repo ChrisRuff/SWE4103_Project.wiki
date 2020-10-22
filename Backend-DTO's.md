@@ -6,6 +6,21 @@ These are the DTO's which have been specified within the namespace 'backend.Cont
 ### public SeatDTO seat  
 **get** retrieves the seat in the class (SeatDTO)  
 **set** edits the seat in the class (SeatDTO)  
+### public int width  
+**get** retrieves the horizontal spec of the class (int)   
+**set** edits the horizontal spec of the class (int)  
+### public int height  
+**get** retrieves the vertical spec of the class (int)   
+**set** edits the vertical spec of the class (int)  
+### public SeatDTO[] DisabledSeats  
+**get** retrieves the array of disabled seats of the class (SeatDTO[])   
+**set** edits the array of disabled seats of the class (SeatDTO[])  
+### public SeatDTO[] ReservedSeats  
+**get** retrieves the array of reserved seats of the class (SeatDTO[])   
+**set** edits the array of reserved seats of the class (SeatDTO[])  
+### public bool response  
+**get** retrieves the response value of some functionality of the class (bool)   
+**set** edits the response value of some functionality of the class (bool)   
 ## SeatDTO  
 ### public int x  
 **get** retrieves the horizontal component of the seats location (integer)  
