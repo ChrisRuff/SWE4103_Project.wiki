@@ -1,9 +1,9 @@
 Contained within the namespace 'backend', SeatController.cs serves as the API controller for the Seat DTO  
 # Functions  
 ### public SeatController(ILogger<SeatController> logger)  
-Input: The logger which is to be used throughout the seat controlling process
-Output: N/A
-Sets up the default logger for the rest of the functionality contained within the program  
+**Input**: The logger which is to be used throughout the seat controlling process  
+**Output**: N/A  
+Sets up the default logger for the rest of the functionality contained within the program    
 ### public List<StudentDTO> AddSeatAPI(List<StudentDTO> students)  
 **Input**: A list of StudentDTO's which are to have their seats added  
 **Output**: A corresponding list of Student DTO's with updated response field  
