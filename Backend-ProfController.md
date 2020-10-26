@@ -1,9 +1,9 @@
 Contained within the namespace 'backend', ProfController.cs serves as the API controller for the Professor DTO  
 # Functions  
 ### public ProfController(ILogger logger)
-Input: The logger which is to be used throughout the professor controlling process
-Output: N/A
-Sets up the default logger for the rest of the functionality contained within the program  
+**Input**: The logger which is to be used throughout the professor controlling process  
+**Output**: N/A  
+Sets up the default logger for the rest of the functionality contained within the program    
 ### public List<ProfDTO> AddProfAPI(List<ProfDTO> profs)  
 **Input**: A list of ProfDTO's which are to be added  
 **Output**: A corresponding list of ProfDTO's with edited response field  
