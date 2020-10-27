@@ -18,6 +18,9 @@ These are the DTO's which have been specified within the namespace 'backend.Cont
 ### public SeatDTO[] ReservedSeats  
 **get** retrieves the array of reserved seats of the class (SeatDTO[])   
 **set** edits the array of reserved seats of the class (SeatDTO[])  
+### public SeatDTO[] AccessibleSeats  
+**get** retrieves the array of seats marked as accessible in the class (SeatDTO[])  
+**set** edits the array of seats marked as accessible in the class (SeatDTO[])  
 ### public bool response  
 **get** retrieves the response value of some functionality of the class (bool)   
 **set** edits the response value of some functionality of the class (bool)   
@@ -28,6 +31,22 @@ These are the DTO's which have been specified within the namespace 'backend.Cont
 ### public int y  
 **get** retrieves the vertical component of the seats location (integer)  
 **set** edits the vertical component of the seats location (integer)  
+## ProfDTO  
+### public string name  
+**get** retrieves the professor name (string)  
+**set** edits the professor name (string)  
+### public string email  
+**get** retrieves the email of the professor (string)  
+**set** edits the email of the professor (string)  
+### public string pass  
+**get** retrieves the professor password (string)  
+**set** edits the professor password (string)  
+### public ClassDTO[] classes  
+**get** retrieves the array of classes for a professor (ClassDTO[])  
+**set** edits the array of classes for a professor (ClassDTO[])  
+### public bool response  
+**get** retrieves a true or false value  
+**set** edits a true or false value
 ## StudentDTO  
 ### public string studentName  
 **get** retrieves the student name (string)  
