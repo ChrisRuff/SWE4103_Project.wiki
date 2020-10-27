@@ -24,6 +24,14 @@ Creates a filter to find if the class with the given name exists. If so, ensures
 
 **Output**: boolean value indicating true if the seat is reserved successfully, false otherwise  
 Creates a filter to find if the class with the given name exists. If so, ensures the given dimensions do not exceed those specified for the class. If they do not, updates the class document within the database  
+### public bool AccessibleSeat(string className, int x, int y)  
+**Input**:  
+1. string representing the name of the class for which the seat is to be marked absent  
+2. integer value representing the horizontal orientation of the seat  
+3. integer value representing the vertical orientation of the seat  
+
+**Output**: boolean value indicating true if the seat is marked accessible successfully, false otherwise  
+Creates a filter to find if the class with the given name exists. If so, ensures the given dimensions do not exceed those specified for the class. If they do not, updates the class document within the database to reflect the accessible seat in the given location   
 ### public bool RemoveClass(string className)  
 **Input**: string representing the name of the class to be removed  
 **Output**: boolean value indicating true if the class successfully removed, false otherwise  
@@ -31,4 +39,8 @@ Creates a filter which will find if the class with this name actually exists, an
 ### public ClassDTO GetClass(string className)  
 **Input**: string representing the name of the class  
 **Output**: the ClassDTO corresponding to the inputted class name  
-Creates a filter which will find the class based on the given name, create a related DTO to be returned, and retrieve the significant disabled and reserved seats for this object.  
+Creates a filter which will find the class based on the given name, create a related DTO to be returned, and retrieve the significant disabled and reserved seats for this object  
+### public bool WipeSeats(string name)  
+**Input**: string representing the name of the desired class  
+**Output**: boolean value indicating true if the class wiped successfully, false otherwise  
+Creates a filter to find the class based on the given name, and upon success resets the seats within the database for the given class to empty arrays 
