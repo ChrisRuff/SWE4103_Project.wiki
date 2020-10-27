@@ -28,36 +28,36 @@ Make sure there are no pre-existing students of a given name. A student is added
 4. GetSeat(string email, string name)  
 
 Make sure there are no pre-existing students of a given name, then add this student, then attempt to add this student again with a desired output of false, as the student has already been added. See what happens when attempt to retrieve a students seat that doesn't exist, then add a seat for this student and ensure this worked. Then change this seat assignment for the student, and assert that this worked. Finally, check to see that an exception is thrown when a seat is searched for in a class for which a student is not assigned  
+### public void GetStudent()  
+#### Code Tested:  
+1. AddStudent(string name, string email, string pass)  
+2. AddClass(string email, string name)  
+3. AddSeat(string email, string name, int x, int y)  
+4. GetStudent(string email)  
+5. RemoveStudent(string email)  
+
+Makes sure there are no students existing of a given name, then add a student of this name, further adding classes to this student, and seats to these classes. Then attempts to retrieve this student, and tests to see that when getting all the information previously allocated, it results in successful expected results. Finally, removes this student  
+### public void MakeClassAndReserve()  
+#### Code Tested: 
+1. MakeClass(string name, int x, int y)  
+2. RemoveClass(string name)  
+3. ReserveSeat(string name, int x, int y)  
+
+Makes sure there are no classes existing of a given name, makes a class of this name, then attempts to make again, expecting failure. Reserves a seat of a given orientation from this class, then attempts to reserve the same seat again, expecting failure. 
 ### public void MakeClassAndDisableSeat()  
 #### Code Tested: 
 1. MakeClass(string name, int x, int y)  
 2. RemoveClass(string name)  
-3. DisableSeat(string name, int x, int y(  
+3. DisableSeat(string name, int x, int y)  
 
 Makes sure there are no classes existing of a given name, makes a class of this name, then attempts to make again, expecting failure. Disables a seat of a given orientation from this class, then attempts to disable the same seat again, expecting failure.  
-### public void GetStudent()  
-#### Code Tested:  
-1. AddStudent(string name, string email, string pass)  
-2. AddClass(string email, string name(  
-3. AddSeat(string email, string class, int x, int y)  
-4. GetStudent(string email)  
-5. RemoveStudent(string email)  
-
-Ensures there are no pre-existing students of a given name, then adds this student. Adds multiple classes to this student, and a seat for each of these classes is added. Retrieves this student, and test to ensure that all of this previously assigned information has transferred appropriately. Finally, the student is removed.  
-### public void MakeClassAndReserve()  
+### public void MakeClassAndAccessible()  
 #### Code Tested:  
 1. MakeClass(string name, int x, int y)  
-2. ReserveSeat(string name, int x, int y)  
-3. RemoveClass(string name)  
+2. RemoveClass(string name)  
+3. AccessibleSeat(string name, int x, int y)  
 
-Makes sure there are no pre-existing classes of a given name. Adds a class, then attempts to add this class again, expecting failure. Reserves a seat in this class, then attempts to reserve the same seat again, expecting failure. Attempts to reserve a seat out of bounds of the classes define orientation, expecting failure. Attempts to reserve a seat in a class which has not been made, expecting failure. Finally, removes the class.  
-### public void MakeClassAndDisable()  
-#### Code Tested:  
-1. MakeClass(string name, int x, int y)  
-2. DisableSeat(string name, int x, int y)  
-3. RemoveClass(string name)  
-
-Makes sure there are no pre-existing classes of given names. Makes these classes, then attempts to make the same classes again, expecting failure. Disable a seat within a class, then tries to disable the same seat, expecting failure. Attempts to disable a seat which is out of bounds of the seat orientation defined for the class, expecting failure. Attempts to disable a seat from a class which has not been made, expecting failure. Finally, removes the class.  
+Make sure there are no classes existing of a given name, make a class of this name, then attempts to make again, expecting failure. Makes accessible a seat of a given orientation from this class, then attempts to make the same seat accessible again, expecting failure. Attempts to make accessible a seat of out of bounds orientation, as well as of a non-existing class, expecting failure for both. Finally, removes the class.  
 ### public void GetProfsClasses()  
 #### Code Tested:  
 1. AddProf(string name, string email, string pass)  
