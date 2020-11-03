@@ -58,20 +58,17 @@ Makes sure there are no classes existing of a given name, makes a class of this 
 3. AccessibleSeat(string name, int x, int y)  
 
 Make sure there are no classes existing of a given name, make a class of this name, then attempts to make again, expecting failure. Makes accessible a seat of a given orientation from this class, then attempts to make the same seat accessible again, expecting failure. Attempts to make accessible a seat of out of bounds orientation, as well as of a non-existing class, expecting failure for both. Finally, removes the class.  
-### public void GetProfsClasses()  
+### public void ProfLogin()  
 #### Code Tested:  
 1. AddProf(string name, string email, string pass)  
-2. AddClassProf(string email, string name)  
-3. GetProfClassName(string email)  
-4. RemoveProf(string email)  
+2. RemoveProf(string email)  
+3. CheckPassProf(string email, string pass)  
 
-Ensures there are no pre-existing profs of a given name, then adds this prof. Adds classes to this prof. Gets the list of these class names, and checks to see that they match what is expected. Attempts to retrieve the list of class names for an uninitialized prof, expecting failure.  
-### public void GetClassTest()  
+Add a professor with specified credentials, then remove a professor with different credentials. Login for the first prof added with proper inputs, expecting success. Then, try with the wrong credential input, expecting failure. Now, tries to login with the credentials for the professor that was removed earlier, expecting failure  
+### public void StudentLogin()  
 #### Code Tested:  
-1. MakeClass(string name, int x, int y)  
-2. DisableSeat(string name, int x, int y)  
-3. ReserveSeat(string name, int x, int y)  
-4. GetClass(string name)  
-5. RemoveClass(string name)  
+1. AddStudent(string name, string email, string pass)  
+2. RemoveStudent(string email)  
+3. CheckPassStudent(string email, string pass)  
 
-Ensures there are no pre-existing classes of a given name, and then adds this class. Disables and reserves multiple seats for this class. Retrieves the ClassDTO that has been created, and checks to ensure that all the data stored thus far has transferred and is represented properly. Removes this class, then attempts to retrieve the DTO again, expecting an exception/failure.  
+Add a student with specified credentials, then remove a student with different credentials. Login for the first student added with proper inputs, expecting success. Then, try with the wrong credential input, expecting failure. Now, tries to login with the credentials for the student that was removed earlier, expecting failure 
