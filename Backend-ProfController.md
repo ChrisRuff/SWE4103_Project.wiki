@@ -20,3 +20,7 @@ Reads in a list of DTO's which have classes to be added, and loops through each 
 **Input**: A list of ProfDTO's (in this case of length 1) for which the corresponding classes are desired    
 **Output**: A list of the classes for the professor specified, represented by name in Strings  
 Attempts to retrieve the class names given the ProfDTO using the functionality GetProfClassnames, throwing an exception and returning a blank list upon failure  
+### public List<ProfDTO> LoginProf(List<ProfDTO> profs)  
+**Input**: A list of ProfDTO's to be logged into the system  
+**Output**: A list of ProfDTO's with edited response field  
+Reads in a list of ProfDTO's, looping through each object and checking the credentials for each using CheckPassProf from the DatabaseConnector. Edits the response field of each object based on the success of this method call, returning the corresponding list  
