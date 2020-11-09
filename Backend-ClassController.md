@@ -8,6 +8,10 @@ Sets up the default logger for the rest of the functionality contained within th
 **Input**: A list of ClassDTO's to be retrieved  
 **Output**: A corresponding list of ClassDTO's with edited response field  
 Reads in a list of DTO's to be retrieved, and traverses through the classes inputted and attempts to retrieve each using 'GetClass' from the DatabseConnector, and updates the response field to indicate the success of each individual retrieval  
+### public List<String> GetAllClassesAPI()  
+**Input**: N/A  
+**Output**: A list of strings representing the classes defined for a given object  
+Retrieves and returns a list of strings which represent all classes through the DatabaseConnector GetAllClasses() method  
 ### public List ClassDTO MakeClassAPI(List ClassDTO classDTOs)  
 **Input**: A list of ClassDTO's to be added  
 **Output**: A corresponding list of ClassDTO's with edited response field  
@@ -16,8 +20,8 @@ Reads in a list of DTO's to be added (made). Traverses through each class inputt
 **Input**: A list of ClassDTO's to be removed  
 **Output**: A corresponding list of ClassDTO's with edited response field  
 Reads in a list of DTO's to be removed. Traverses through each inputted class and attempts to remove using 'RemoveClass' from the DatabaseConnector, and updates the response field to indicate the success of each unique removal  
-### public List StudentDTO AddClass(List StudentDTO students)  
-**Input**: A list of StudentDTO's to have classes added within  
-**Output**: A corresponding list of StudentDTO's with edited response field  
-Reads in a list of DTO's to have classes added within. Traverses through each inputted student, and then each class within this student. Attempts to add these classes using 'AddClass' from the DatabaseConnector, and updates the response field to indicate the success of each individual addition 
+### public List ClassDTO ChangeFreqAPI(List ClassDTO classes)  
+**Input**: A list of ClassDTO's which are to have their frequency of notification changed  
+**Output**: A corresponding list of ClassDTO's with edited response field  
+Reads in a list of DTO's to be edited. Traverses through each inputted class and attempts to edit the frequency of each using 'ChangeFreq' from the DatabaseConnector, and updates the response field to indicate the success of each individual edit attempt   
 
