@@ -12,6 +12,9 @@ These are the DTO's which have been specified within the namespace 'backend.Cont
 ### public int height  
 **get** retrieves the vertical spec of the class (int)   
 **set** edits the vertical spec of the class (int)  
+### public int notificationFreq  
+**get** retrieves the value representing the desired frequency of notification for a class (int)  
+**set** edits the value representing the desired frequency of notification for a class (int)  
 ### public SeatDTO[] DisabledSeats  
 **get** retrieves the array of disabled seats of the class (SeatDTO[])   
 **set** edits the array of disabled seats of the class (SeatDTO[])  
