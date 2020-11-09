@@ -24,6 +24,10 @@ Creates a filter to find if the class with the given name exists. If so, ensures
 
 **Output**: boolean value indicating true if the seat is reserved successfully, false otherwise  
 Creates a filter to find if the class with the given name exists. If so, ensures the given dimensions do not exceed those specified for the class. If they do not, updates the class document within the database  
+### public List String GetAllClasses()  
+**Input**: N/A  
+**Output**: A list of strings representing the classes unique to a specified object  
+Creates an initially empty string list, then retrieves a query of class objects contained within the object from which this is being called. Traverses through this list and adds the name field for each class object to the aforementioned string list. Upon completion of traversal, returns this list of class names  
 ### public bool AccessibleSeat(string className, int x, int y)  
 **Input**:  
 1. string representing the name of the class for which the seat is to be marked absent  
@@ -43,4 +47,11 @@ Creates a filter which will find the class based on the given name, create a rel
 ### public bool WipeSeats(string name)  
 **Input**: string representing the name of the desired class  
 **Output**: boolean value indicating true if the class wiped successfully, false otherwise  
-Creates a filter to find the class based on the given name, and upon success resets the seats within the database for the given class to empty arrays 
+Creates a filter to find the class based on the given name, and upon success resets the seats within the database for the given class to empty arrays  
+### public bool ChangeFreq(string className, int newF)  
+**Input**:  
+1. string representing the name of the class for which the frequency is to be changed  
+2. integer representing the new frequency which is to override the previously defined frequency  
+
+**Output**: boolean value indicating true if the frequency changed successfully, false otherwise  
+Creates a filter to find the class based on the given name, and upon success creates an update routine which will take the class object found from the filtering and update the frequency with the inputted integer. Returns true upon successful completion of this, or false if some operation fails previous to this point  
