@@ -23,5 +23,9 @@ Reads in a list of DTO's to be removed. Traverses through each inputted class an
 ### public List ClassDTO ChangeFreqAPI(List ClassDTO classes)  
 **Input**: A list of ClassDTO's which are to have their frequency of notification changed  
 **Output**: A corresponding list of ClassDTO's with edited response field  
-Reads in a list of DTO's to be edited. Traverses through each inputted class and attempts to edit the frequency of each using 'ChangeFreq' from the DatabaseConnector, and updates the response field to indicate the success of each individual edit attempt   
+Reads in a list of DTO's to be edited. Traverses through each inputted class and attempts to edit the frequency of each using 'ChangeFreq' from the DatabaseConnector, and updates the response field to indicate the success of each individual edit attempt  
+### public List ClassDTO SetMandatoryStatus(List ClassDTO classes)  
+**Input**: A list of ClassDTO's to have mandatory status set  
+**Output**: A related list of ClassDTO's with edited response field  
+Reads in a list of DTO's, traversing through each and setting the mandatory status using 'setMandatory' from the DatabaseConnector, editing the corresponding response field based on the success of this operation   
 
