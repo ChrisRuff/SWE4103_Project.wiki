@@ -24,6 +24,10 @@ Reads in a list of DTO's to have seats reserved. Filters through each and attemp
 **Input**: A list of ClassDTO's which are to have seats marked as accessible  
 **Output**: A corresponding list of ClassDTO's with updated response field  
 Reads in a list of DTO's to have seats marked as accessible. Filters through each and attempts to mark seats as accessible using 'AccessibleSeat' in the DatabaseConnetor, editing the response field to indicate the success of each individual marking  
+### public List ClassDTO OpenSeatAPI(List ClassDTO classDTOs)  
+**Input**: A list of ClassDTO's which are to have seats marked as open  
+**Output**: A corresponding list of ClassDTO's with updated response field  
+Reads in a list of DTO's to have seats marked as accessible. Filters through each and attempts to mark seats as open using 'OpenSeat' in the Database Connector, editing the response field to indicate the success of each individual marking   
 ### public List ClassDTO WipeSeats(List ClassDTO classDTOs)  
 **Input**: A list of ClassDTO's which are to be wiped of their seats  
 **Output**: A corresponding list of ClassDTO's with updated response field  
