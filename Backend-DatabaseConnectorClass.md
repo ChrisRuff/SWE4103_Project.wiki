@@ -16,6 +16,14 @@ Creates a filter which searches for pre-existing classes of the same name. If no
 
 **Output**: boolean value indicating true if the seat successfully removed, false otherwise  
 Creates a filter to find if the class with the given name exists. If so, ensures the given dimensions do not exceed those specified for the class. If they do not, updates the class document within the database  
+### public bool OpenSeat(string className, int x, int y)  
+**Input**:  
+1. string representing the class name  
+2. integer value representing the horizontal orientation of the seat  
+3. integer value representing the vertical orientation of the seat  
+
+**Output**: boolean value indicating true if the seat successfully set as open, false otherwise  
+Creates a filter to find the class of a given name. Checks to ensure the class exists and the inputted seat dimensions do not exceed those set for the given class. Should either of these fail, false is returned. Then confirms the seat is not already open, returning false if it is. Otherwise, creates an update routine to update the class document within the database and returning true  
 ### public bool ReserveSeat(string className, int x, int y)  
 **Input**:  
 1. string representing the class for which the seat is to be reserved  
@@ -40,6 +48,13 @@ Creates a filter to find if the class with the given name exists. If so, ensures
 **Input**: string representing the name of the class to be removed  
 **Output**: boolean value indicating true if the class successfully removed, false otherwise  
 Creates a filter which will find if the class with this name actually exists, and if so does the work of actually removing it from the database  
+### public bool setMandatory(string className, bool mandatory)  
+**Input**:  
+1. string representing the name of the class  
+2. boolean value representing the desired state of mandatory status  
+
+**Output**: boolean value indicating true if the mandatory status successfully changed, false otherwise  
+Creates a filter to find the class of a given name, and an update routine to edit the classes mandatory status. Ensures the class exists, returning false if not and executing the aforementioned update routine using the inputted mandatory status value  
 ### public ClassDTO GetClass(string className)  
 **Input**: string representing the name of the class  
 **Output**: the ClassDTO corresponding to the inputted class name  
