@@ -20,5 +20,10 @@ Executes a CheckPass on the inputted student, and upon success will retrieve thi
 **Input**: A list of StudentDTO's to be logged into the system  
 **Output**: A related list of StudentDTO's with edited response field  
 Loops through the inputted list of StudentDTO's, checking the credentials of each using CheckPassStudent from the DatabaseConnector. Edits the response of each object based on the success of this check, and returns the corresponding list  
+### public List StudentDTO AddClass(List StudentDTO students)  
+**Input**: A list of Student DTO's to have a class added  
+**Output**: A related list of StudentDTO's with edited response field  
+Loops through the inputted list of StudentDTO's, and loops through the corresponding list of classes contained in each of these students, adding each using AddClass from the DatabaseConnector. Edits the response field of each object based on the success of this functionality   
+
  
  
