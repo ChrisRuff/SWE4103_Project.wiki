@@ -58,6 +58,23 @@ Makes sure there are no classes existing of a given name, makes a class of this 
 3. AccessibleSeat(string name, int x, int y)  
 
 Make sure there are no classes existing of a given name, make a class of this name, then attempts to make again, expecting failure. Makes accessible a seat of a given orientation from this class, then attempts to make the same seat accessible again, expecting failure. Attempts to make accessible a seat of out of bounds orientation, as well as of a non-existing class, expecting failure for both. Finally, removes the class.  
+### public void RemoveClass()  
+#### Code Tested:  
+1. MakeClass(string name, int x, int y)  
+2. AddProf(string name, string email, string pass)  
+3. AddClassProf(string email, string name)  
+4. GetProfClassNames(string email)  
+5. RemoveClass(string name)  
+
+Makes a class to be used for testing. Creates a prof and adds the class to this prof. Assures that the first class Object found in this prof object is the appropriate one we have added. Now attempts to remove the class that was previously added. Tries to retrieve a count of class objects from the prof, expecting a return of 0. 
+### public void setMandatory()  
+#### Code Tested:  
+1. RemoveClass(string name)  
+2. setMandatory(string name, bool mandatory)  
+3. MakeClass(string name, int x, int y)  
+4. GetClass(string name)  
+
+Initializes test data by removing a desired class, ensuring there is no mandatory setting for a class that doesn't exist, and then creating a class to be used for tests. This class has its mandatory status retrieved, expecting false to begin. The status is then attempted to be set to true, with this being asserted to true. This same set of operations is done with the mandatory setting being edited to show as false, with this being asserted as True for the expected outcome of a mandatory setting as false. The class is then removed to clean up  
 ### public void ProfLogin()  
 #### Code Tested:  
 1. AddProf(string name, string email, string pass)  
