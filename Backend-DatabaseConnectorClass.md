@@ -1,5 +1,5 @@
 Contained within the namespace 'backend', DatabaseConnectorClass.cs is designed to facilitate class specific connections and interactions with the mongoDB database. It will accept only one connection at a time.  
-#Functions:  
+# Functions:  
 ### public bool MakeClass(string name, int width, int height)  
 **Input**:  
 1. string representing the name of the class which is to be added  
