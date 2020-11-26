@@ -1,5 +1,4 @@
-Contained within the namespace 'backend', InviteLinkController.cs serves as the API controller for the invite link functionality  
-# Functions  
+Contained within the namespace 'backend', DatabaseConnectorInviteLink.cs is designed to facilitate invite link specific connections and interactions with the mongoDB database. It will accept only one connection at a time  
 ### public string GenerateInviteKey(string className)  
 **Input**: string representing the name of the class  
 **Output**: string representing the link generated to register for this given class  
