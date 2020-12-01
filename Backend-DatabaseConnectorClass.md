@@ -70,3 +70,19 @@ Creates a filter to find the class based on the given name, and upon success res
 
 **Output**: boolean value indicating true if the frequency changed successfully, false otherwise  
 Creates a filter to find the class based on the given name, and upon success creates an update routine which will take the class object found from the filtering and update the frequency with the inputted integer. Returns true upon successful completion of this, or false if some operation fails previous to this point  
+### public bool AddAttendance(string className, string date, string[] students)  
+**Input**:  
+1. string representing the name of the desired class  
+2. string representing the day of attendance  
+3. string[] representing the students to be marked as absent    
+
+**Output**: boolean value indicating true if the attendance added successfully, false otherwise  
+Creates a filter to find classes based on the inputted name and upon success isolates the roster for this class. Should the class not currently have a roster, then traverses the list of students in the inputted array, creating a BsonDocument for each student who is being marked as absent and adding to this newly created roster with the inputted date as an initial absence. If the class already has a roster, the list of inputted students is traversed, and within each index of this traversal the class roster is traversed, the specified student is tested against the current roster object for equality, and upon equality this student within the roster has the date added as an absence. Once this absence is added, the index within the student array is marked as 'included'. These traversals deal with the students who have previously missed a class. To deal with the students having their first absence, the list of students is again traversed, and for any index not marked as 'included', a BsonDocument is created with an initial absence on the inputted day and added to the roster. Should any of the searching queries resultant output be empty, false is returned, otherwise true is returned upon the completion of all student updating  
+### public bool EditClass(string className, int width, int height)  
+**Input**:  
+1. string representing the class name  
+2. integer value representing the horizontal orientation of the class  
+3. integer value representing the vertical orientation of the class  
+
+**Output**: boolean value indicating true if the class edited successfully, false otherwise  
+Creates a filter to find a class based on the inputted name, returning false if no class found. Next creates an update routine which updates the width and height of the discovered class. Finally returns the boolean value retrieved from applying 'WipeSeats' to the class that was found, which is done in order to re-initialize the seat grid for the class    
