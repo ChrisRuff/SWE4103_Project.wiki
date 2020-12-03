@@ -29,4 +29,8 @@ Creates a filter to find the professor with the given email. Creates an update r
 ### public List<String> GetProfClassNames(string email)  
 **Input**: string representing the email of the desired professor  
 **Output**: a list of strings, contained within is the classes which have been found for the specified professor  
-Searches the database for the professor with the given email. Throws an exception upon failure, creates and updates a list with the found class names if a professor is foound.
+Searches the database for the professor with the given email. Throws an exception upon failure, creates and updates a list with the found class names if a professor is found  
+### public ProfDTO GetProf(string email)  
+**Input**: string representing the email of the Professor to be retrieved  
+**Output**: The ProfDTO corresponding to the inputted email  
+Creates a query based on the inputted email string, then attempts to find this query. Should this fail, an exception is thrown. Otherwise, for the first resultant prof from the query, their information (name, email, classes) are retrieved from the query result, converted to the necessary form, then added to a previously initialized empty DTO, which is returned upon completion   
