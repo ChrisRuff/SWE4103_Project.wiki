@@ -27,7 +27,7 @@ These are the DTO's which have been specified within the namespace 'backend.Cont
 ### public SeatDTO[] AccessibleSeats  
 **get** retrieves the array of seats marked as accessible in the class (SeatDTO[])  
 **set** edits the array of seats marked as accessible in the class (SeatDTO[])  
-### public SeatDTO OpenSeats  
+### public SeatDTO[] OpenSeats  
 **get** retrieves the array of seats marked as open in the class (SeatDTO[])  
 **set** edits the array of seats marked as open in the class (SeatDTO[])  
 ### public string ClassCode  
@@ -69,7 +69,7 @@ These are the DTO's which have been specified within the namespace 'backend.Cont
 **get** retrieves a true or false value  
 **set** edits a true or false value
 ## StudentDTO  
-### public string studentName  
+### public string name  
 **get** retrieves the student name (string)  
 **set** edits the student name (string)  
 ### public ClassDTO[] classes  
@@ -88,12 +88,18 @@ These are the DTO's which have been specified within the namespace 'backend.Cont
 ### public string[] studentNames  
 **get** retrieves the array of student names contained within the roster (string[])  
 **set** edits the array of student names contained within the roster (string[])  
+### public string studentName  
+**get** retrieves a singular student name (string)   
+**set** edits a singular student name (string)  
 ### public string date  
 **get** retrieves the current date applying to the roster (string)  
 **set** edits the current date applying to the roster (string)  
 ### public string className  
 **get** retrieves the name of the class applying to this roster (string)  
 **set** edits the name of the class applying to this roster (string)  
+### public string[] daysMissed  
+**get** retrieves an array containing number of days missed by students in roster (string[])  
+**set** edits an array of number of days missed by students in a roster (string[])  
 ### public bool response  
 **get** retrieves a true or false value  
 **set** alters a true or false value
