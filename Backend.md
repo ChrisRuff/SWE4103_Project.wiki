@@ -1,1 +1,0 @@
-Classes and functionality contained within the backend of the project
