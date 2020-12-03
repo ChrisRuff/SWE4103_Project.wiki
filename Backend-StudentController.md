@@ -12,6 +12,10 @@ Goes through the list of Student DTO's and adds the object at each index to the 
 **Input**: A list of Student DTO's which is to be removed  
 **Output**: The revised list of Student DTO's  
 Cycles through the inputted list, clearing it of the student email at each given index, updating the database appropriately   
+### public List StudentDTO RemoveClassFromStudent(List StudentDTO students)  
+**Input**: A list of Student DTO's which are to have a class removed  
+**Output**: A related list of Student DTO's with updated response field  
+Traverses through the inputted list of Student DTO's, and for each student traverses their corresponding list of enrolled classes, updated their response field based on the success of attempted removal via 'RemoveClassFromStudent' from the Database Connector. Finally returns this response updated list of DTO's   
 ### public StudentDTO GetStudentAPI(StudentDTO student)  
 **Input**: A Student DTO  
 **Output**: A related significant Student DTO  
