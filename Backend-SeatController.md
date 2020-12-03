@@ -20,6 +20,10 @@ Reads in a list of DTO's to have seats disabled. Filters through each and attemp
 **Input**: A list of ClassDTO's which are to have seats reserved  
 **Output**: A corresponding list of ClasssDTO's with updated response field  
 Reads in a list of DTO's to have seats reserved. Filters through each and attempts to reserve seats using 'ReserveSeat' in the DatabaseConnetor, editing the response field to indicate the success of each individual reservation  
+### public List ClassDTO UnReserveSeatAPI(List ClassDTO classDTOs)  
+**Input**: A list of ClassDTO's to have seats unreserved  
+**Output**: A corresponding list of ClassDTO's with updated response field  
+Traverses the list of inputted ClassDTO's, attempting to unreserve seats within each using 'UnReserveSeat' from the DatabaseConnector, editing the response field based on the success of each attempt, so the final response value within the ClassDTO reflects the overall success of these unreserve attempts  
 ### public List ClassDTO AccessibleSeatAPI(List ClassDTO classDTOs)  
 **Input**: A list of ClassDTO's which are to have seats marked as accessible  
 **Output**: A corresponding list of ClassDTO's with updated response field  
