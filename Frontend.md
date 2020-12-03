@@ -1,1 +1,0 @@
-Containers and Libraries combining with the main app source code to assemble the frontend of the project
