@@ -21,6 +21,13 @@ Creates a filter which will find a student matching the given email, creates an 
 
 **Output**:  boolean value indicating true if student successfully removed, false otherwise  
 Creates a filter which will find the student with the given email, and delete said student if the search query produces a result  
+### public bool RemoveClassFromStudent(string email, string className)  
+**Input**:  
+1. string representing the email of the student to have a class removed  
+2. string representing the name of the class to be removed  
+
+**Output**: boolean value indicating true if the class removed successfully, false otherwise  
+Creates a filter to find the student with the given name, and then retrieves the classes from this student. Checks each of these class names against the inputted class name. Should these names not match, the class is then added to a new list of classes. Once completely traversed, only the non-name inputted classes should be left in the new list. The students class list is then updated, using this newly created class list as input. Upon this successful update, true is returned, false otherwise   
 ### public bool AddClass(string studentEmail, string className)  
 **Input**: 
 1. string representing the email of the desired student
