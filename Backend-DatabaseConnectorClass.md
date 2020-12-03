@@ -46,6 +46,10 @@ Creates an initially empty string list, then retrieves a query of class objects 
 Creates a filter to find if the class with the given name exists. If so, ensures the given dimensions do not exceed those specified for the class. If they do not, updates the class document within the database to reflect the accessible seat in the given location   
 ### public bool RemoveClass(string className)  
 **Input**: string representing the name of the class to be removed  
+**Output**: boolean value indicating true if the class removed successfully, false otherwise  
+Creates a filter to find if the class with the given name exists. If so, actually deletes this class via updating the class query in both student and professor objects tied to this class by inputting the given class name as the object to be pulled. Finally returns true after all this completed, or false at any point through the process should a search query come back unsatisfactory  
+### public bool RemoveClass(string className)  
+**Input**: string representing the name of the class to be removed  
 **Output**: boolean value indicating true if the class successfully removed, false otherwise  
 Creates a filter which will find if the class with this name actually exists, and if so does the work of actually removing it from the database  
 ### public bool setMandatory(string className, bool mandatory)  
@@ -58,7 +62,7 @@ Creates a filter to find the class of a given name, and an update routine to edi
 ### public ClassDTO GetClass(string className)  
 **Input**: string representing the name of the class  
 **Output**: the ClassDTO corresponding to the inputted class name  
-Creates a filter which will find the class based on the given name, create a related DTO to be returned, and retrieve the significant disabled and reserved seats for this object  
+Creates a filter which will find the class based on the given name, create a related DTO to be returned, and retrieve the significant disabled, open, accessible and reserved seats for this object as well as retrieves the roster for this class    
 ### public bool WipeSeats(string name)  
 **Input**: string representing the name of the desired class  
 **Output**: boolean value indicating true if the class wiped successfully, false otherwise  
