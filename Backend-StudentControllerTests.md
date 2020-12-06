@@ -11,7 +11,20 @@ Gets a group of test students and sets the controller. Removes pre-existing stud
 1. RemoveStudent(StudentDTO student)  
 2. AddStudent(StudentDTO student)  
 
-Gets test students and sets the controller. Removes pre-existing students, refreshes the Student DTO with new students, and attempts to remove individually     
+Gets test students and sets the controller. Removes pre-existing students, refreshes the Student DTO with new students, and attempts to remove individually  
+### public void RemoveClassFromStudent()  
+**Code Tested**:  
+1. RemoveStudent(string email)  
+2. AddStudent(StudentDTO student)  
+3. RemoveClass(string name)  
+4. MakeClassAPI(ClassDTO class)  
+5. AddClass(StudentDTO student)  
+6. GetStudentAPI(StudentSTO student)  
+7. RemoveClassFromStudent(StudentDTO student)  
+8. RemoveStudent(StudentDTO student)  
+9. RemoveClassAPI(ClassDTO class)  
+
+Get a test student and a test class and set the corresponding controllers. Ensure the student is not already in the database, and then add, expecting success. Repeat this set of actions for the created class. Now add this class to the created student, expecting success. Retrieve this student object and ensure the specified length for their class list is equal to one, as only the class recently created and added should be present. Now attempt to utilize the remove class from student functionality, expecting true as a resultant response. Finally cleanup by removing the created test student and class   
 ### public void GetStudent()  
 **Code Tested**:  
 1. AddStudent(StudentDTO student)  
