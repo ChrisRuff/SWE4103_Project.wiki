@@ -44,7 +44,7 @@ Makes sure there are no students existing of a given name, then add a student of
 3. ReserveSeat(string name, int x, int y)  
 
 Makes sure there are no classes existing of a given name, makes a class of this name, then attempts to make again, expecting failure. Reserves a seat of a given orientation from this class, then attempts to reserve the same seat again, expecting failure. 
-### public void MakeClassAndDisableSeat()  
+### public void MakeClassAndDisable()  
 #### Code Tested: 
 1. MakeClass(string name, int x, int y)  
 2. RemoveClass(string name)  
@@ -88,4 +88,36 @@ Add a professor with specified credentials, then remove a professor with differe
 2. RemoveStudent(string email)  
 3. CheckPassStudent(string email, string pass)  
 
-Add a student with specified credentials, then remove a student with different credentials. Login for the first student added with proper inputs, expecting success. Then, try with the wrong credential input, expecting failure. Now, tries to login with the credentials for the student that was removed earlier, expecting failure 
+Add a student with specified credentials, then remove a student with different credentials. Login for the first student added with proper inputs, expecting success. Then, try with the wrong credential input, expecting failure. Now, tries to login with the credentials for the student that was removed earlier, expecting failure  
+### public void GetStudent()  
+#### Code Tested:  
+1. AddStudent(string name, string email, string pass)  
+2. AddClass(string email, string name)  
+3. AddSeat(string email, string name, int x, int y)  
+4. GetStudent(string email)  
+5. RemoveStudent(string email)  
+
+Ensure a given student doesn't exist. Now create a student, add two classes to this created student and a seat within each class within the student. Retrieve the student and set this retrieved student equal to a variable for testing. Check that all credentials for this student match the ones manually assigned upon creation (name, email, classes and corresponding seat co-ordinates). Finally remove the student that was created to clean up.  
+### public void AddAttendance()  
+#### Code Tested:  
+1. MakeClass(string name, int x, int y)  
+2. AddAttendance(string name, string date, string[] students)  
+3. RemoveClass(string name)  
+
+Ensure a class of a given name doesn't exist, then create this class. Create a string array of student names for testing, then use this array to add attendance to this created class. Add another attendance using the same data but a different date. Create a new and different student name test string array, and add attendance again. Store all the results of these additions in separate variables, and assert all being true indicating successful completion of attendance adding  
+### public void EditSeatPlan()  
+#### Code Tested:  
+1. MakeClass(string name, int x, int y)  
+2. GetClass(string name)  
+3. EditClass(string name, int x, int y)  
+4. RemoveClass(string name)  
+
+Ensure a class of a given name doesn't exist, then create this class. Set a variable equal to the result of the attempted retrieval of this class. Assert that the dimensions of this variable representing the class is in fact the same as what was specified upon creation. Now edit the class, asserting that this action is successful. Now re-assign the variable to the retrieval of the edited class, and assert that these dimensions are what was specified upon editing the class  
+### public void UnReserveSeat()  
+#### Code Tested:  
+1. MakeClass(string name, int x, int y)  
+2. AddStudent(string name, string email, string pass)  
+3. ReserveSeat(string name, int x, int y, string email)  
+4. UnReserveSeat(string name, int x, int y)  
+
+Ensure a class of a given name doesn't exist, then create this class. Assert this action being executed successfully, then assert failure upon trying to make the class again. Add a student to the database, then assert success when reserving a seat for this student in the created class. Assert success upon un-reserving this same seat, and assert failure upon attempting to once again unreserve the seat which has been previously unreserved  
